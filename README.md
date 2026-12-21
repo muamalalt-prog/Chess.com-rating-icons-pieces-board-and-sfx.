@@ -4,4 +4,6 @@ A simple html file that contains high quality, downloadable chess.com elements i
 
 UI is AI made, media isn't. (all made by chess.com)
 
+Notice: I have added a custom made rating icon. (a purple brilliant symbol with three exclamation marks [!!!] named "Insane")
+
 Just leaving this out there since I couldn't find a place to download chess.com media and elements.
